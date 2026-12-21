@@ -1,0 +1,29 @@
+# Unreal Engine generated folders (rebuilt automatically, never commit)
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+.vs/
+.vscode/
+.idea/
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# Visual Studio and Rider files that Unreal generates
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# Packaged game builds (upload these to Steam, not to Git)
+/Packaged/
+/Releases/
+*.pak
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
